@@ -1,0 +1,12 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: fit-content;
+  width: 700px;
+  flex-direction: column;
+  padding: 1rem;
+  background-color: transparent;
+  min-height: 80vh;
+  overflow: hidden;
+}

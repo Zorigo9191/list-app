@@ -1,0 +1,53 @@
+.header-Items {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 500px;
+}
+
+@media (min-width: 768px) {
+  .header-Items {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 800px;
+  }
+
+  .btn-action {
+    grid-column: span 2;
+  }
+}
+
+.input-item {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.FName,
+.LName,
+.EMail,
+.Birthday {
+  padding: 0.75rem;
+  outline: none;
+  gap: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: var(--border-radius);
+  font-size: 16px;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  box-shadow: var(--box-shadow-0, --box-shadow-1,);
+}
+
+label {
+  color: white;
+}
+
+#birthday {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: var(--border-radius);
+  border: none;
+}

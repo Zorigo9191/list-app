@@ -1,0 +1,36 @@
+body {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+  background-color: #525050;
+  width: 100%;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+:root {
+  --primary-color: #3498db;
+  --input-border: #ccc;
+  --input-focus: #808a84;
+  --spacing-small: 8px;
+  --border-radius: 6px;
+  --background-color: rgb(36, 35, 35);
+  --font-color: #ddd;
+  --btn-color: rgb(12, 12, 12);
+  --box-shadow-0: inset 6px 6px 12px #bec3c9;
+  --box-shadow-1: inset -6px -6px 12px #ffffff;
+  --box-shadow-2: 20px 20px 60px #bec3c9;
+  --box-shadow-3: -20px -20px 60px #ffffff;
+}
